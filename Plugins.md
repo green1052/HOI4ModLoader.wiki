@@ -3,18 +3,18 @@
 | Plugin | What it does | Multiplayer |
 |---|---|---|
 | [Queues](#queues) | National focus and research queues: Shift+click to reserve, numbers show the order | ✅ |
-| [AutoConstruction](#autoconstruction) | Auto construction targets per building, auto supply, auto production | ✅ |
-| [[FrontLine]] | Front line micro (rotation, plugging, cordons, escape, attacks, reserves) plus battle plan and operation (blitz, pincer) hotkeys | ✅ |
-| [[ArmySupport]] | Air wings and railway guns for field marshals, railway gun positioning, airbase capacity, auto rebase, auto aggressiveness and day/night, auto ground crews and aces, paradrops and invasions to several targets with auto support, battle plan keys for them, army organizer | ✅ (field marshals: spread over armies; railway gun positioning: single player) |
-| [ChecksumPatcher](#checksumpatcher) | Keeps achievements with mods | ✅ |
+| [Auto Construction](#auto-construction) | Auto construction targets per building, auto supply, auto production | ✅ |
+| [[FrontLine|Front Line]] | Front line micro (rotation, plugging, cordons, escape, attacks, reserves) plus battle plan and operation (blitz, pincer) hotkeys | ✅ |
+| [[ArmySupport|Army Support]] | Air wings and railway guns for field marshals, railway gun positioning, airbase capacity, auto rebase, auto aggressiveness and day/night, auto ground crews and aces, paradrops and invasions to several targets with auto support, battle plan keys for them, army organizer | ✅ (field marshals: spread over armies; railway gun positioning: single player) |
+| [Checksum Patcher](#checksum-patcher) | Keeps achievements with mods | ✅ |
 | [Fonts](#fonts) | The game's text in an installed font or a .ttf/.otf/.ttc file | ✅ |
 | [Reroll](#reroll) | A fresh random seed at every load, so reloading doesn't replay the same dice | Single player only |
-| [[AiAssist]] | Add-on for Sheep Mod: fixes AI logic its scripts can't reach | Single player only |
+| [[AiAssist|AI Assist]] | Add-on for Sheep Mod: fixes AI logic its scripts can't reach | Single player only |
 | [Intelligence](#intelligence) | Drag operatives in the intelligence screen's bottom bar to reorder them; finished operations clear themselves | ✅ (operative drag: single player) |
-| [DiscordPresence](#discordpresence) | Your country and the game date in your Discord status | ✅ |
-| [LocFallback](#locfallback) | Mods without a translation show in English | ✅ |
+| [Discord Rich Presence](#discord-rich-presence) | Your country and the game date in your Discord status | ✅ |
+| [Loc Fallback](#loc-fallback) | Mods without a translation show in English | ✅ |
 
-FrontLine, ArmySupport and AiAssist have a page each; the rest are described below.
+Front Line, Army Support and AI Assist have a page each; the rest are described below.
 
 ## Queues
 **Shift+click** a national focus or a technology to reserve it, again to unqueue it. Queued entries show their position as a number (before the focus name, or on the tech's bonus line).
@@ -22,7 +22,7 @@ FrontLine, ArmySupport and AiAssist have a page each; the rest are described bel
 - Unqueueing a focus also unqueues the queued focuses that need it.
 - Focuses that can no longer start are dropped; fully researched techs leave the queue.
 
-## AutoConstruction
+## Auto Construction
 In the construction tab, **Shift+click** a building to raise its auto construction target by 1, **Ctrl+Shift+click** by 5, **Ctrl+click** to lower it by 1, **Alt+click** to turn it off and take its lines not started yet out of the queue.
 - The button shows how many are still to be built as `+N`.
 - Targets are kept per country for the session, across loads.
@@ -38,7 +38,7 @@ In the construction tab, **Shift+click** a building to raise its auto constructi
 - Settings: surplus threshold (`SurplusPercent`, 50 % of need), `CoverDays` (60), factories moved per game day (`MovesPerTurn`, 2).
 - No line is created or emptied.
 
-## ChecksumPatcher
+## Checksum Patcher
 Keeps achievements available when mods change the checksum (Ironman already works with mods). Patched in memory only.
 
 ## Fonts
@@ -61,11 +61,11 @@ The drag is single player only: the game has no command to reorder operatives, s
 - In the intelligence screen, drag an operative in the bottom bar to another place, as army cards are dragged: it follows the mouse and the others make room.
 - A finished operation clears itself from the operations list `DismissDays` (7) game days after it finished, as closing its overview does; its outcome was already applied. 0: never.
 
-## DiscordPresence
+## Discord Rich Presence
 Your Discord status shows the country you play (its name for its current ideology, in the game's language), the game date, multiplayer, and the time played; the main menu outside a game.
 - Needs the Discord desktop app running on the same PC.
 - `ApplicationId`: Discord shows the status under a Discord application's name. It works out of the box with the project's application; to show another name, create one at [discord.com/developers](https://discord.com/developers/applications) (New Application) and paste its Application ID. Empty: off.
 - The status clears within a minute after the game closes or the plugin is turned off.
 
-## LocFallback
+## Loc Fallback
 Mods without a translation show in English. Mods that already ship your language are left alone.

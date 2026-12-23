@@ -1,4 +1,4 @@
-# ArmySupport
+# Army Support
 
 - **Field marshals** (`FieldMarshal`, on): right-click a marshal's card with air wings or railway guns selected.
   - Single player: they are attached to the marshal. His air wings support all his armies' battles; his railway guns cover all his armies.

@@ -1,4 +1,4 @@
-# AiAssist
+# AI Assist
 
 An add-on for [Sheep Mod](https://github.com/Sheep-of-Latrobe/sheeps-mod): it fixes vanilla AI logic that the mod's scripts can't reach, with no bonuses. It does nothing without Sheep Mod. Each feature can be turned off in its settings.
 

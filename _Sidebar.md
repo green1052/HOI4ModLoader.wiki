@@ -1,9 +1,9 @@
 - [[Home]]
 - [[Installation]]
 - [[Plugins]]
-  - [[FrontLine]]
-  - [[ArmySupport]]
-  - [[AiAssist]]
+  - [[FrontLine|Front Line]]
+  - [[ArmySupport|Army Support]]
+  - [[AiAssist|AI Assist]]
 - [[Speed tips]]
 - [[Multiplayer]]
 - **The loader**
@@ -11,5 +11,4 @@
   - [[Start-up speed]]
   - [[Game fixes]]
 - [[Troubleshooting]]
-- [[Development]]
 - [[License and disclaimer]]

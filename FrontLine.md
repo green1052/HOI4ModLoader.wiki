@@ -1,4 +1,4 @@
-# FrontLine
+# Front Line
 
 Does the front line micro a player would do by hand, with the battle plan UI's own commands (multiplayer works).
 - Divisions taken off a front go back onto it once their job is done.
@@ -67,7 +67,7 @@ Does the front line micro a player would do by hand, with the battle plan UI's o
 - The map shows an arrow per spearhead (red: blitz, orange: pincer). The log says why an operation didn't start.
 
 **Your divisions stay put** (`PlayerRepositions`, off)
-- While off, FrontLine doesn't move your divisions off your battle plans to stand elsewhere (depth defence, fire brigade, shuffles, cordons).
+- While off, Front Line doesn't move your divisions off your battle plans to stand elsewhere (depth defence, fire brigade, shuffles, cordons).
 - It still acts where they stand (rotation, plugging, escape, breakouts, attacks) and on the operation keys.
 
 **Apply to AI** (`ApplyToAI`, off, single player)
