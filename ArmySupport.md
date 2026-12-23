@@ -1,0 +1,27 @@
+# ArmySupport
+
+- **Field marshals** (`FieldMarshal`, on): right-click a marshal's card with air wings or railway guns selected.
+  - Single player: they are attached to the marshal. His air wings support all his armies' battles; his railway guns cover all his armies.
+  - Multiplayer: they are spread over the marshal's armies instead.
+  - Cards keep the **+** slot once every air wing type is attached, for more wings.
+- **Railway gun positioning** (single player): guns stay just behind the front instead of on it, and never ship out by sea.
+  - Settings: `FrontPenalty` (500; 0: off), `NoSeaTransfer` (on).
+- **Airbase capacity:** with air wings selected, **Shift+right-click** an airbase to send only the wings that fit.
+- **Auto rebase:** a wing whose airbase covers less than `Coverage` (100 %; 0: off) of its mission region moves to a base with room that covers more.
+- **Auto aces** (`AutoAces`, on): daily, idle aces are put on air wings without an ace, wings on a mission first.
+  - Fallen aces are taken off their wings, which vanilla never does (in single player, for every country).
+- **Auto aggressiveness** (`AutoAggressiveness`, No retreat): an air wing you put on a mission gets that level of the wing panel's aggressiveness dropdown (No retreat / Normal operations / Low intensity).
+  - Put on a mission again after training or waiting: applied again. A level you pick while the wing keeps its mission is left alone, as are wings already on a mission when a game loads.
+- **Auto day/night** (`AutoDayNight`, off): an air wing you put on a mission gets that entry of the wing panel's period dropdown (Day / Night / Day and night), the same way as auto aggressiveness.
+- **Auto ground crews** (`AutoGroundCrews`, off): turns More Ground Crews on in the two regions where your wings fight hardest.
+  - Only while command power stays above `GroundCrewsReserve` (50).
+  - Turned off where the fighting stops for three days. Regions you turn off yourself are left alone.
+- **Paradrop to several destinations** (`SplitDrops`, on): select several paratrooper divisions, press the paradrop button, click the airbase, then click destinations one after another.
+  - Each further destination gets its share as a new paradrop from the same airbase; the divisions end up evenly spread.
+- **Auto paradrop transports** (`AutoTransports`, on): a paradrop with no transport planes on the paradrop mission at its airbase gets the idle transport wings that reach its target.
+- **Invasion to several beaches** (`SplitInvasions`, on): select several divisions, press the naval invasion button, click the port, then click beaches one after another.
+  - Each further beach gets its share as a new invasion from the same port; the divisions end up evenly spread.
+- **Auto invasion support** (`AutoSupport`, on): a naval invasion with no task force on naval invasion support gets your idle (holding, not fighting) task forces on that mission over the sea regions by its port and beaches.
+- **Army organizer** (`Organize`, on): select divisions and press **Ctrl+Alt+G**.
+  - They are split into full armies of nearby divisions; an army already at least half full stays as it is.
+  - Each new army gets the best idle general and joins the army group most of its divisions came from (or a new one under the best idle field marshal).
