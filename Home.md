@@ -13,7 +13,6 @@ The latest zip is on the [releases page](https://github.com/green1052/HOI4ModLoa
   - [[Front Line|FrontLine]]
   - [[Army Support|ArmySupport]]
   - [[AI Assist|AiAssist]]
-- [[Speed tips]]: game options only, no plugin needed
 - [[Multiplayer]]
 - The loader
   - [[Performance engine]]

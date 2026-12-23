@@ -4,7 +4,6 @@
   - [[Front Line|FrontLine]]
   - [[Army Support|ArmySupport]]
   - [[AI Assist|AiAssist]]
-- [[Speed tips]]
 - [[Multiplayer]]
 - **The loader**
   - [[Performance engine]]
