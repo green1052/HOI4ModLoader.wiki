@@ -4,12 +4,12 @@
 |---|---|---|
 | [Queues](#queues) | National focus and research queues: Shift+click to reserve, numbers show the order | ✅ |
 | [Auto Construction](#auto-construction) | Auto construction targets per building, auto supply, auto production | ✅ |
-| [[FrontLine|Front Line]] | Front line micro (rotation, plugging, cordons, escape, attacks, reserves) plus battle plan and operation (blitz, pincer) hotkeys | ✅ |
-| [[ArmySupport|Army Support]] | Air wings and railway guns for field marshals, railway gun positioning, airbase capacity, auto rebase, auto aggressiveness and day/night, auto ground crews and aces, paradrops and invasions to several targets with auto support, battle plan keys for them, army organizer | ✅ (field marshals: spread over armies; railway gun positioning: single player) |
+| [[Front Line|FrontLine]] | Front line micro (rotation, plugging, cordons, escape, attacks, reserves) plus battle plan and operation (blitz, pincer) hotkeys | ✅ |
+| [[Army Support|ArmySupport]] | Air wings and railway guns for field marshals, railway gun positioning, airbase capacity, auto rebase, auto aggressiveness and day/night, auto ground crews and aces, paradrops and invasions to several targets with auto support, battle plan keys for them, army organizer | ✅ (field marshals: spread over armies; railway gun positioning: single player) |
 | [Checksum Patcher](#checksum-patcher) | Keeps achievements with mods | ✅ |
 | [Fonts](#fonts) | The game's text in an installed font or a .ttf/.otf/.ttc file | ✅ |
 | [Reroll](#reroll) | A fresh random seed at every load, so reloading doesn't replay the same dice | Single player only |
-| [[AiAssist|AI Assist]] | Add-on for Sheep Mod: fixes AI logic its scripts can't reach | Single player only |
+| [[AI Assist|AiAssist]] | Add-on for Sheep Mod: fixes AI logic its scripts can't reach | Single player only |
 | [Intelligence](#intelligence) | Drag operatives in the intelligence screen's bottom bar to reorder them; finished operations clear themselves | ✅ (operative drag: single player) |
 | [Discord Rich Presence](#discord-rich-presence) | Your country and the game date in your Discord status | ✅ |
 | [Loc Fallback](#loc-fallback) | Mods without a translation show in English | ✅ |

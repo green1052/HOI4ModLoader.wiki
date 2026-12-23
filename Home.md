@@ -10,9 +10,9 @@ The latest zip is on the [releases page](https://github.com/green1052/HOI4ModLoa
 
 - [[Installation]]: requirements, installing, updating, uninstalling and the Mods tab
 - [[Plugins]]: the bundled plugins and what each does
-  - [[FrontLine|Front Line]]
-  - [[ArmySupport|Army Support]]
-  - [[AiAssist|AI Assist]]
+  - [[Front Line|FrontLine]]
+  - [[Army Support|ArmySupport]]
+  - [[AI Assist|AiAssist]]
 - [[Speed tips]]: game options only, no plugin needed
 - [[Multiplayer]]
 - The loader
