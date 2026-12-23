@@ -1,9 +1,9 @@
 - [[Home]]
 - [[Installation]]
 - [[Plugins]]
-  - [[Front Line|FrontLine]]
-  - [[Army Support|ArmySupport]]
-  - [[AI Assist|AiAssist]]
+  - [Front Line](https://github.com/green1052/HOI4ModLoader/wiki/FrontLine)
+  - [Army Support](https://github.com/green1052/HOI4ModLoader/wiki/ArmySupport)
+  - [AI Assist](https://github.com/green1052/HOI4ModLoader/wiki/AiAssist)
 - [[Multiplayer]]
 - **The loader**
   - [[Performance engine]]
